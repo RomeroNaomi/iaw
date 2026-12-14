@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web Personal</title>
+</head>
+<body>
+
+    <header>
+        <h1>mi sitio web personal</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre mi</a></li>
+            <li><a href="#materias">Materias Favoritas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section id="sobre-mi">
+        <h2>Sobre mi</h2>
+                <img src="Imagen.jpg" width="150">
+        <p>Mi nombre es Ely Naomi y Me gusta que me llamen Naomi, me apasiona bailar y leer y en los momento que leo o estoy concentrada me gusta escuchar música o ver una serie o Movies mientras estudio </p>
+    </section>
+
+    <section id="materias">
+        <h2>Materias Favoritas</h2>
+        <ul>
+            <li>Ingles</li>
+            <li>Ciencias</li>
+            <li>Tutoria</li>
+            <li>Programación</li>
+            <li>Matemáticas</li>
+        </ul>
+        
+        <h3>Horario Escolar</h3>
+        <table border="1">
+            <tr>
+                <th>♫</th>
+                <th>DIA</th>
+                <th>HORA</th>
+            </tr>
+            <tr>
+                <td>Programación</td>
+                <td>Lunes</td>
+                <td>08:00 - 10:00</td>
+            </tr>
+            <tr>
+                <td>Matemáticas</td>
+                <td>Martes</td>
+                <td>10:00 - 12:00</td>
+            </tr>
+            <tr>
+                <td>Ingles</td>
+                <td>Tútoria</td>
+                <td>08:00 - 10:00</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="contacto">
+        <h2>Formulario de Registro</h2>
+        <p>Un formulario en HTML se utiliza para datos del usuario. La etiqueta principal es: &lt;form&gt;</p>
+        
+        <form action="#" method="post">
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+
+            <label for="correo">Correo Electronico:</label><br>
+            <input type="email" id="correo" name="correo" required><br><br>
+
+            <label for="edad">Edad:</label><br>
+            <input type="number" id="edad" name="edad" required><br><br>
+
+            <label>Genero:</label><br>
+            <input type="radio" name="Genero" value="Masculino">
+            <label>Masculino</label><br>
+            <input type="radio" name="Genero" value="Femenino">
+            <label>Femenino</label><br><br>
+
+            <label for="comentarios">Comentarios:</label><br>
+            <textarea id="comentarios" name="comentarios" rows="4" cols="30"></textarea><br><br>
+
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpiar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Romero Rivera Ely Naomi</p>
+        <p>Grupo: 5CPM</p>
+        <p>Año: 2026</p>
+    </footer>
+
+</body>
+</html>

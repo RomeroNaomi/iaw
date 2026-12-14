@@ -1,0 +1,15 @@
+body{
+ font-family:Tahoma;
+ font-size:14px
+}
+Section{
+ background:#CCC;
+ max-width:200px;
+ padding: 10px
+}
+img{
+ width: 200px;
+}
+ul{
+ list-style: circle;
+}

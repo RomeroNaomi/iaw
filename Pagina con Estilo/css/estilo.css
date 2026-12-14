@@ -1,0 +1,24 @@
+/* Fondo para el body + color de texto + fuente */
+body{
+    background-color: #eef2f7; /* Fondo para el body */
+    color: #333; /* Color de texto */
+    font-family: Arial, Tahoma, sans-serif; /* Tipo de letra */
+    font-size: 18px; /* Tamaño */
+    text-align: center;
+    padding: 30px;
+}
+
+h1{
+    color: #09F;
+}
+
+/* Fondo diferente para la tarjeta */
+.tarjeta{
+    background-color: white; /* Fondo diferente para la tarjeta */
+    color: #09F;
+    border: 2px solid #09F;
+    border-radius: 10px;
+    width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+}
