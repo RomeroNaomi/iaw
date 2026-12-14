@@ -1,0 +1,57 @@
+section{
+    width: 250px;
+    margin: 20px;
+}
+
+#lista{
+    counter-reset: li;
+    list-style: none;
+    padding: 0;
+}
+
+#lista li{
+    position: relative;
+    display: block;
+    padding: .4em .4em .4em 2em;
+    margin: .5em 0;
+    background: pink;
+    color: grey;
+    border-radius: .3em;
+    transition: all .3s ease-out;
+}
+
+#lista li a{
+    text-decoration: none;
+    color: grey;
+    font-size: 15px;
+}
+
+#lista li:hover{
+    background: #eee;
+}
+
+#lista li:hover:before{
+    transform: rotate(360deg);
+}
+
+#lista li:before{
+    content: counter(li);
+    counter-increment: li;
+    position: absolute;
+    left: -1.3em;
+    top: 50%;
+    margin-top: -1.3em;
+    background: #5A5A5A;
+    color: white;
+    height: 2em;
+    width: 2em;
+    line-height: 2em;
+    border: .3em solid #fff;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 2em;
+    transition: all .3s ease-out;
+}
+#lista il li a {
+text-decoration:none;
+}
